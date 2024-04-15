@@ -1,1 +1,23 @@
-Welcome to the break-the-web wiki!
+
+
+### Hier test ik performance van de Zara
+
+### Mobile 
+
+<img width="1186" alt="Scherm­afbeelding 2024-04-15 om 18 23 29" src="https://github.com/Akikosophia/break-the-web/assets/144008863/6fffeed6-4ed6-485b-9107-004edb508b74">
+
+### Diagnostische gegevens
+
+<img width="499" alt="Scherm­afbeelding 2024-04-15 om 18 24 29" src="https://github.com/Akikosophia/break-the-web/assets/144008863/493e74ac-64c0-47a1-918a-4d2a2957d75c">
+<img width="505" alt="Scherm­afbeelding 2024-04-15 om 18 24 53" src="https://github.com/Akikosophia/break-the-web/assets/144008863/61377d42-a8e4-4499-885d-07ffc193bd55">
+
+### Desktop
+
+<img width="1422" alt="Scherm­afbeelding 2024-04-15 om 18 35 28" src="https://github.com/Akikosophia/break-the-web/assets/144008863/c395d63a-8c14-420e-98f5-aaa97a3b8242">
+
+### Diagnotische gegevens
+<img width="510" alt="Scherm­afbeelding 2024-04-15 om 18 36 10" src="https://github.com/Akikosophia/break-the-web/assets/144008863/dfeca787-982b-493e-9824-4b88cdace50b">
+
+
+
+
