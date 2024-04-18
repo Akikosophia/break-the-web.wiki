@@ -24,5 +24,10 @@ Ik heb de afbeeldingen uitgezet bij de website van de Zara. De afbeelding zie je
 <img width="340" alt="Scherm­afbeelding 2024-04-17 om 11 20 26" src="https://github.com/Akikosophia/break-the-web/assets/144008863/bc3ca1ec-34a1-4233-b6c5-39d35692c20e">
 <img width="343" alt="Scherm­afbeelding 2024-04-17 om 11 20 53" src="https://github.com/Akikosophia/break-the-web/assets/144008863/67458b2d-a31b-459b-b8a2-725db280528a">
 
+### Fonts & Icons
+<img width="1428" alt="Scherm­afbeelding 2024-04-18 om 11 18 30" src="https://github.com/Akikosophia/break-the-web/assets/144008863/2c267b4f-5245-43b5-ac5f-ca8b28857e90">
+
+<img width="395" alt="Scherm­afbeelding 2024-04-18 om 11 33 00" src="https://github.com/Akikosophia/break-the-web/assets/144008863/d2ac356c-bd56-4d3e-bb41-30e1576edfd7">
+
 
 
