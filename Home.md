@@ -17,6 +17,10 @@
 ### Diagnotische gegevens
 <img width="510" alt="Scherm­afbeelding 2024-04-15 om 18 36 10" src="https://github.com/Akikosophia/break-the-web/assets/144008863/dfeca787-982b-493e-9824-4b88cdace50b">
 
-
 ### Afbeeldingen
+
+<img width="340" alt="Scherm­afbeelding 2024-04-17 om 11 20 26" src="https://github.com/Akikosophia/break-the-web/assets/144008863/bc3ca1ec-34a1-4233-b6c5-39d35692c20e">
+<img width="343" alt="Scherm­afbeelding 2024-04-17 om 11 20 53" src="https://github.com/Akikosophia/break-the-web/assets/144008863/67458b2d-a31b-459b-b8a2-725db280528a">
+
+
 
