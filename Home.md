@@ -18,5 +18,5 @@
 <img width="510" alt="Scherm­afbeelding 2024-04-15 om 18 36 10" src="https://github.com/Akikosophia/break-the-web/assets/144008863/dfeca787-982b-493e-9824-4b88cdace50b">
 
 
-
+### Afbeeldingen
 
