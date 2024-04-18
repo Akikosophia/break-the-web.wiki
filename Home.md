@@ -19,6 +19,8 @@
 
 ### Afbeeldingen
 
+Ik heb de afbeeldingen uitgezet bij de website van de Zara. De afbeelding zie je nu niet
+
 <img width="340" alt="Scherm­afbeelding 2024-04-17 om 11 20 26" src="https://github.com/Akikosophia/break-the-web/assets/144008863/bc3ca1ec-34a1-4233-b6c5-39d35692c20e">
 <img width="343" alt="Scherm­afbeelding 2024-04-17 om 11 20 53" src="https://github.com/Akikosophia/break-the-web/assets/144008863/67458b2d-a31b-459b-b8a2-725db280528a">
 
