@@ -1,3 +1,8 @@
+### Core web vitals
+
+<img width="1322" alt="Scherm­afbeelding 2024-04-19 om 09 49 06" src="https://github.com/Akikosophia/break-the-web/assets/144008863/fad4bc27-d404-482b-881a-ffdc20a14c36">
+
+* Een goed LCP waarde is 2.5 seconde of minder dan dat.
 
 ### Hier test ik performance test met lighthouse van de Zara
 
@@ -7,8 +12,23 @@
 
 ### Diagnostische gegevens
 
+Hier word aangegeven welke gegevens niet snel genoeg zijn
+
 <img width="499" alt="Scherm­afbeelding 2024-04-15 om 18 24 29" src="https://github.com/Akikosophia/break-the-web/assets/144008863/493e74ac-64c0-47a1-918a-4d2a2957d75c">
 <img width="505" alt="Scherm­afbeelding 2024-04-15 om 18 24 53" src="https://github.com/Akikosophia/break-the-web/assets/144008863/61377d42-a8e4-4499-885d-07ffc193bd55">
+
+### LCP Content
+<img width="473" alt="Scherm­afbeelding 2024-04-19 om 09 50 28" src="https://github.com/Akikosophia/break-the-web/assets/144008863/29898ca6-cc9d-4557-a5c6-690a7845a618">
+
+### Verkorte van de Javascript
+* [Verzend alleen de code die uw gebruikers nodig hebben door codesplitsing te implementeren](https://web.dev/articles/reduce-javascript-payloads-with-code-splitting?hl=nl) .
+* [Verklein en comprimeer uw code](https://web.dev/articles/reduce-network-payloads-using-text-compression?hl=nl) .
+* [Verwijder ongebruikte code](https://web.dev/articles/remove-unused-code?hl=nl) .
+* [Verminder netwerktrips door uw code in de cache op te slaan met het PRPL-patroon](https://web.dev/articles/apply-instant-loading-with-prpl?hl=nl) .
+
+### CSS
+* Hier word de dry toegepast hierdoor kun je css code verkleinen 
+<img width="561" alt="Scherm­afbeelding 2024-04-19 om 10 20 41" src="https://github.com/Akikosophia/break-the-web/assets/144008863/a8bceafa-0450-4675-aa8b-ff615f2d56ce">
 
 ### Desktop
 
@@ -16,6 +36,10 @@
 
 ### Diagnotische gegevens
 <img width="510" alt="Scherm­afbeelding 2024-04-15 om 18 36 10" src="https://github.com/Akikosophia/break-the-web/assets/144008863/dfeca787-982b-493e-9824-4b88cdace50b">
+
+### Conclusie Performance Lighthouse test
+
+De score van de desktop versie is beter dan dat het op de mobiele versie is in de performance test in Lighthouse die ik heb gemaakt.
 
 ### Pagespeed Insight
 
@@ -28,26 +52,3 @@
 <img width="1440" alt="Scherm­afbeelding 2024-04-18 om 12 08 44" src="https://github.com/Akikosophia/break-the-web/assets/144008863/66c9f8b5-a34e-4e46-8d3f-685ea928c57c">
 
 <img width="1437" alt="Scherm­afbeelding 2024-04-18 om 12 09 06" src="https://github.com/Akikosophia/break-the-web/assets/144008863/d42420b5-e5b9-48b6-a3ba-ef02d9748f49">
-
-### Afbeeldingen
-
-Ik heb de afbeeldingen uitgezet bij de website van de Zara. De afbeelding zie je nu niet. 
-
-<img width="340" alt="Scherm­afbeelding 2024-04-17 om 11 20 26" src="https://github.com/Akikosophia/break-the-web/assets/144008863/bc3ca1ec-34a1-4233-b6c5-39d35692c20e">
-<img width="343" alt="Scherm­afbeelding 2024-04-17 om 11 20 53" src="https://github.com/Akikosophia/break-the-web/assets/144008863/67458b2d-a31b-459b-b8a2-725db280528a">
-
-### Fonts & Icons
-
-Om dit te kunnen testen heb ik wel een web tool gedownload zodat ik de styles uit kon zetten.
-
-De huidige font die de Zara heeft (helvetica) word niet getoond ook staan hierdoor de originele icons uit
-
-<img width="1428" alt="Scherm­afbeelding 2024-04-18 om 11 18 30" src="https://github.com/Akikosophia/break-the-web/assets/144008863/2c267b4f-5245-43b5-ac5f-ca8b28857e90">
-
-<img width="395" alt="Scherm­afbeelding 2024-04-18 om 11 33 00" src="https://github.com/Akikosophia/break-the-web/assets/144008863/d2ac356c-bd56-4d3e-bb41-30e1576edfd7">
-
-
-
-
-
-
