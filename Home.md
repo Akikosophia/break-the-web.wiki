@@ -2,8 +2,6 @@
 
 <img width="1322" alt="Scherm­afbeelding 2024-04-19 om 09 49 06" src="https://github.com/Akikosophia/break-the-web/assets/144008863/fad4bc27-d404-482b-881a-ffdc20a14c36">
 
-* Een goed LCP waarde is 2.5 seconde of minder dan dat.
-
 ### Hier test ik performance test met lighthouse van de Zara
 
 ### Mobile 
