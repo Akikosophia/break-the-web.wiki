@@ -26,7 +26,7 @@ Hier word aangegeven welke gegevens niet snel genoeg zijn
 * [Verwijder ongebruikte code](https://web.dev/articles/remove-unused-code?hl=nl) .
 * [Verminder netwerktrips door uw code in de cache op te slaan met het PRPL-patroon](https://web.dev/articles/apply-instant-loading-with-prpl?hl=nl) .
 
-### CSS
+### CSS Voorbeeld
 * Hier word de dry toegepast hierdoor kun je css code verkleinen 
 <img width="561" alt="Scherm­afbeelding 2024-04-19 om 10 20 41" src="https://github.com/Akikosophia/break-the-web/assets/144008863/a8bceafa-0450-4675-aa8b-ff615f2d56ce">
 
@@ -44,11 +44,13 @@ De score van de desktop versie is beter dan dat het op de mobiele versie is in d
 ### Pagespeed Insight
 
 ### Desktop
-<img width="1440" alt="Scherm­afbeelding 2024-04-18 om 12 09 37" src="https://github.com/Akikosophia/break-the-web/assets/144008863/f77a054c-971e-4169-b897-8cbf33a075d0">
 
 <img width="1425" alt="Scherm­afbeelding 2024-04-18 om 12 09 25" src="https://github.com/Akikosophia/break-the-web/assets/144008863/8ef70ead-6648-4407-9647-7d32d6e8d455">
 
+<img width="1440" alt="Scherm­afbeelding 2024-04-18 om 12 09 37" src="https://github.com/Akikosophia/break-the-web/assets/144008863/f77a054c-971e-4169-b897-8cbf33a075d0">
+
 ### Mobile
-<img width="1440" alt="Scherm­afbeelding 2024-04-18 om 12 08 44" src="https://github.com/Akikosophia/break-the-web/assets/144008863/66c9f8b5-a34e-4e46-8d3f-685ea928c57c">
 
 <img width="1437" alt="Scherm­afbeelding 2024-04-18 om 12 09 06" src="https://github.com/Akikosophia/break-the-web/assets/144008863/d42420b5-e5b9-48b6-a3ba-ef02d9748f49">
+
+<img width="1440" alt="Scherm­afbeelding 2024-04-18 om 12 08 44" src="https://github.com/Akikosophia/break-the-web/assets/144008863/66c9f8b5-a34e-4e46-8d3f-685ea928c57c">
