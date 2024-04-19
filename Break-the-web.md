@@ -37,6 +37,14 @@ Hier word aangegeven welke gegevens niet snel genoeg zijn
 
 De score van de desktop versie is beter dan dat het op de mobiele versie is in de performance test in Lighthouse die ik heb gemaakt.
 
+### Features Fonts Icons & Afbeeldingen
+
+* Hiervoor heb ik een web tool gedownload zodat ik wat dingen uit kon zetten
+<img width="340" alt="Scherm­afbeelding 2024-04-17 om 11 20 26" src="https://github.com/Akikosophia/break-the-web/assets/144008863/47b527be-1fac-481e-8468-5cd9e0451f31">
+<img width="343" alt="Scherm­afbeelding 2024-04-17 om 11 20 53" src="https://github.com/Akikosophia/break-the-web/assets/144008863/1983bd54-2263-41d9-bc63-a53840d6887d">
+<img width="1428" alt="Scherm­afbeelding 2024-04-18 om 11 18 30" src="https://github.com/Akikosophia/break-the-web/assets/144008863/aef29191-6a6a-489d-9753-0933d1a9cec6">
+<img width="395" alt="Scherm­afbeelding 2024-04-18 om 11 33 00" src="https://github.com/Akikosophia/break-the-web/assets/144008863/118747c5-fac8-49f2-b462-9df56e4600ee">
+
 ### Pagespeed Insight
 
 ### Desktop
@@ -51,12 +59,5 @@ De score van de desktop versie is beter dan dat het op de mobiele versie is in d
 
 <img width="1440" alt="Scherm­afbeelding 2024-04-18 om 12 08 44" src="https://github.com/Akikosophia/break-the-web/assets/144008863/66c9f8b5-a34e-4e46-8d3f-685ea928c57c">
 
-### Features Fonts Icons & Afbeeldingen
-
-* Hiervoor heb ik een web tool gedownload zodat ik wat dingen uit kon zetten
-<img width="340" alt="Scherm­afbeelding 2024-04-17 om 11 20 26" src="https://github.com/Akikosophia/break-the-web/assets/144008863/47b527be-1fac-481e-8468-5cd9e0451f31">
-<img width="343" alt="Scherm­afbeelding 2024-04-17 om 11 20 53" src="https://github.com/Akikosophia/break-the-web/assets/144008863/1983bd54-2263-41d9-bc63-a53840d6887d">
-<img width="1428" alt="Scherm­afbeelding 2024-04-18 om 11 18 30" src="https://github.com/Akikosophia/break-the-web/assets/144008863/aef29191-6a6a-489d-9753-0933d1a9cec6">
-<img width="395" alt="Scherm­afbeelding 2024-04-18 om 11 33 00" src="https://github.com/Akikosophia/break-the-web/assets/144008863/118747c5-fac8-49f2-b462-9df56e4600ee">
 
 
